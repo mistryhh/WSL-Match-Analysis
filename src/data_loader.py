@@ -1,5 +1,5 @@
 import pandas as pd
-from statsbomb import sb
+from statsbombpy import sb
 import streamlit as st
 
 @st.cache_data
