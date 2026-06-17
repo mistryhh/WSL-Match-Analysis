@@ -1,0 +1,6 @@
+statsbombpy==1.13.0
+pandas
+numpy
+matplotlib
+mplsoccer
+streamlit
